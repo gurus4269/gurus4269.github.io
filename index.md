@@ -9,6 +9,7 @@
 
 - [作品](#works)
   - [Dungeon｜Unity RPG](#dungeon)
+    - [spine 的偽3D全動畫](#dungeon-pseudo-3d)
     - [新手教學](#dungeon-tutorial)
     - [多樣地圖](#dungeon-maps)
     - [烹飪畫面](#dungeon-cooking)
@@ -28,19 +29,25 @@
 
 獨立開發中的 Unity RPG，持續製作遊戲內容與玩法。
 
+#### spine 的偽3D全動畫 {#dungeon-pseudo-3d}
+
+<iframe src="https://www.youtube-nocookie.com/embed/HFO2a3-FbAw" title="Dungeon spine 的偽3D全動畫" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 #### 新手教學 {#dungeon-tutorial}
 
 <iframe src="https://www.youtube-nocookie.com/embed/PtXqxKuwxhU" title="Dungeon 新手教學" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### 多樣地圖 {#dungeon-maps}
 
-<iframe src="https://www.youtube-nocookie.com/embed/MsYxmrSHlo4" title="Dungeon 多樣地圖" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe src="https://www.youtube-nocookie.com/embed/WlANVh6-Enc" title="Dungeon 多樣地圖" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### 烹飪畫面 {#dungeon-cooking}
 
 <iframe src="https://www.youtube-nocookie.com/embed/qsA9nwJlou4" title="Dungeon 烹飪畫面" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ### Spine 動畫作品 ( 左:原動畫 | 右:換原動畫 ) {#spine}
+
+<iframe src="https://www.youtube-nocookie.com/embed/tp4faw-CNpg" title="圖生spine工作流" style="width: 100%; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 #### Slay The Spire {#spine-slay-the-spire}
 
